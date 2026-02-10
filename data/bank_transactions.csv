@@ -1,0 +1,19 @@
+Transaction_ID,Merchant_Name,Transaction_Date,Amount,Card_Network,Status,Fee
+TXN001,Java House,2026-02-01,1500,Visa,Processed,45
+TXN002,Carrefour,2026-02-01,3200,Mastercard,Processed,96
+TXN003,Naivas,2026-02-02,850,Visa,Processed,25.5
+TXN004,KFC,2026-02-02,1200,Mastercard,Processed,36
+TXN005,Nakumatt,2026-02-03,5000,Visa,Failed,0
+TXN006,Java House,2026-02-03,2000,Visa,Processed,60
+TXN007,Carrefour,2026-02-04,4500,Mastercard,Processed,135
+TXN008,Naivas,2026-02-04,1200,Visa,Processed,36
+TXN009,Java House,2026-02-05,1800,Mastercard,Processed,54
+TXN010,KFC,2026-02-05,950,Visa,Processed,28.5
+TXN011,Carrefour,2026-02-06,2800,Visa,Processed,84
+TXN012,Naivas,2026-02-06,1500,Mastercard,Processed,45
+TXN013,Java House,2026-02-07,2200,Visa,Processed,66
+TXN014,KFC,2026-02-07,1100,Mastercard,Processed,33
+TXN015,Carrefour,2026-02-08,3500,Visa,Failed,0
+TXN016,Naivas,2026-02-08,980,Mastercard,Processed,29.4
+TXN017,Java House,2026-02-09,1650,Visa,Processed,49.5
+TXN018,KFC,2026-02-09,1350,Mastercard,Processed,40.5

@@ -1,0 +1,5 @@
+Settlement_ID,Merchant_Name,Settlement_Date,Total_Amount,Number_of_Transactions
+SETT001,Java House,2026-02-10,7084,4
+SETT002,Carrefour,2026-02-10,10004,3
+SETT003,Naivas,2026-02-10,4314.6,4
+SETT004,KFC,2026-02-10,3263.5,3
